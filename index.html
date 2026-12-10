@@ -1,0 +1,853 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOUINIHOSTING | Cloud web hosting, VPS and dedicated servers</title>
+<meta name="description" content="Simple web hosting for anyone launching or moving a site. StarterPlus from $3.92/mo, billed yearly at $47.00: 5 domains, 500 email accounts, multilingual control panel, 1-click ins">
+<meta property="og:title" content="SOUINIHOSTING | Cloud web hosting, VPS and dedicated servers">
+<meta property="og:description" content="Simple web hosting for anyone launching or moving a site. StarterPlus from $3.92/mo, billed yearly at $47.00: 5 domains, 500 email accounts, multilingual control panel, 1-click ins">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a2540">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+CjxyZWN0IHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgcng9IjgiIGZpbGw9IiMwYTI1NDAiLz4KPHBhdGggZD0iTTEwIDIxaDEyYTUgNSAwIDAgMCAxLTkuOUE3IDcgMCAwIDAgOS40IDEyIDQuMiA0LjIgMCAwIDAgMTAgMjF6IiBmaWxsPSJub25lIiBzdHJva2U9IiM0ZmMzZmYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8cGF0aCBkPSJNMTIgMTdoOE0xMiAxOS41aDUiIHN0cm9rZT0iIzEyYjVhNSIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8L3N2Zz4K" type="image/svg+xml">
+<style>/* SOUINIHOSTING */
+:root{
+  --navy:#0a2540; --navy-2:#0d2f52; --ink:#132b45; --body:#3d5570;
+  --line:#dfe7f1; --bg:#f6f9fd; --white:#fff;
+  --accent:#1f7ae0; --accent-2:#12b5a5;
+  --radius:14px; --shadow:0 10px 30px rgba(10,37,64,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans Arabic",sans-serif;
+  color:var(--body);background:var(--white);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{color:var(--ink);line-height:1.2;margin:0 0 .5em}
+h1{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.02em}
+h2{font-size:clamp(1.4rem,2.4vw,1.9rem);letter-spacing:-.01em}
+h3{font-size:1.15rem}
+p{margin:0 0 1em}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:50}
+
+/* header */
+.site-head{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.head-inner{display:flex;align-items:center;gap:24px;min-height:72px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:var(--navy);text-decoration:none}
+.brand:hover{text-decoration:none}
+.brand-mark{width:34px;height:34px;color:var(--accent);display:inline-flex}
+.brand-mark svg{width:34px;height:34px}
+.brand-name{font-weight:800;letter-spacing:.06em;font-size:1.05rem;color:var(--navy)}
+.brand-name span{font-weight:400;color:var(--accent)}
+.brand-name.small{font-size:1rem;margin-bottom:8px}
+.main-nav{display:flex;gap:22px;margin-inline-start:auto;flex-wrap:wrap}
+.main-nav a{color:var(--ink);font-size:.95rem;font-weight:500}
+.main-nav a.active{color:var(--accent)}
+.lang-switch{display:flex;gap:6px;border:1px solid var(--line);border-radius:999px;padding:4px}
+.lang-switch a{font-size:.78rem;font-weight:700;color:var(--body);padding:3px 9px;border-radius:999px;letter-spacing:.04em}
+.lang-switch a.active{background:var(--navy);color:#fff}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 24px;border-radius:999px;
+  font-weight:600;font-size:.97rem;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn-solid{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff;box-shadow:0 8px 20px rgba(31,122,224,.25)}
+.btn-ghost{background:transparent;color:var(--navy);border:1px solid rgba(10,37,64,.25)}
+.link{font-weight:600}
+
+/* hero */
+.hero{background:radial-gradient(1200px 600px at 15% -10%,#e8f2ff 0%,transparent 60%),
+  radial-gradient(900px 500px at 100% 0%,#e3fbf7 0%,transparent 55%),var(--bg);
+  border-bottom:1px solid var(--line);padding:clamp(48px,7vw,84px) 0}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.75rem;font-weight:700;color:var(--accent);margin-bottom:14px}
+.lead{font-size:1.1rem;max-width:56ch}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+
+/* plan card */
+.plan-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px;box-shadow:var(--shadow)}
+.plan-head h3{margin-bottom:6px}
+.plan-price{display:flex;align-items:baseline;gap:4px;color:var(--navy)}
+.plan-price .amount{font-size:2.5rem;font-weight:800;letter-spacing:-.02em}
+.plan-price .period{font-size:1rem;font-weight:600;color:var(--body)}
+.plan-billing{margin:6px 0 18px;font-size:.92rem;color:var(--body)}
+.plan-list{list-style:none;padding:0;margin:0 0 22px}
+.plan-list li{position:relative;padding-inline-start:26px;margin-bottom:9px;font-size:.95rem}
+.plan-list li:before{content:"";position:absolute;inset-inline-start:0;top:.55em;width:14px;height:8px;
+  border-inline-start:2px solid var(--accent-2);border-bottom:2px solid var(--accent-2);transform:rotate(-45deg)}
+.plan-list.two{columns:2;column-gap:34px}
+.plan-card .btn{width:100%}
+
+/* sections */
+.section{padding:clamp(44px,6vw,76px) 0}
+.section.alt{background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.grid{display:grid;gap:22px}
+.grid.three{grid-template-columns:repeat(3,1fr)}
+.grid.two{grid-template-columns:repeat(2,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:0 4px 16px rgba(10,37,64,.04)}
+.card h3{margin-bottom:8px}
+.card p:last-child{margin-bottom:0}
+.card.tall{display:flex;flex-direction:column}
+.card.tall .link{margin-top:auto;padding-top:8px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.dc-list{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.dc-list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;font-weight:600;color:var(--ink)}
+.cta-band{background:linear-gradient(135deg,var(--navy),var(--navy-2));color:#eaf2fb}
+.cta-band h2,.cta-band h3{color:#fff}
+.cta-inner{display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap}
+.cta-inner p{max-width:60ch;margin-bottom:0;color:#c8d9ec}
+.cta-actions{display:flex;gap:12px;flex-wrap:wrap}
+.cta-band .btn-ghost{color:#fff;border-color:rgba(255,255,255,.45)}
+
+/* page head */
+.page-head{background:var(--bg);border-bottom:1px solid var(--line);padding:clamp(40px,6vw,68px) 0}
+.page-head .lead{margin-bottom:0}
+.muted{color:#5b7391}
+.fineprint{font-size:.85rem;color:#6a819c;margin-top:14px}
+
+/* plans page */
+.plan-wide{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px;box-shadow:var(--shadow);margin-top:26px}
+.plan-wide-head{display:flex;align-items:flex-start;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:22px}
+.row-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.price-inline{font-size:1.5rem;font-weight:800;color:var(--navy);margin:0 0 14px}
+
+/* contact */
+.big-mail{font-size:1.25rem;font-weight:700;word-break:break-all}
+.phone-list{list-style:none;padding:0;margin:0}
+.phone-list li{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--line)}
+.phone-list li:last-child{border-bottom:0}
+.phone-list .label{color:var(--body);font-size:.92rem}
+
+/* footer */
+.site-foot{background:#081d33;color:#9fb6ce;padding:56px 0 26px;font-size:.93rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.site-foot h4{color:#fff;font-size:.82rem;text-transform:uppercase;letter-spacing:.12em;margin-bottom:12px}
+.site-foot ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.site-foot a{color:#c6d8ea}
+.site-foot .brand-name{color:#fff}
+.foot-legal{border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding-top:18px;font-size:.82rem;color:#8299b1}
+.foot-legal p{margin:0 0 6px}
+
+@media (max-width:920px){
+  .hero-inner,.two-col,.grid.two,.grid.three{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .plan-list.two{columns:1}
+}
+@media (max-width:560px){
+  .head-inner{gap:12px;padding-top:10px;padding-bottom:10px}
+  .main-nav{order:3;width:100%;gap:14px;margin-inline-start:0}
+  .lang-switch{margin-inline-start:auto}
+  .foot-grid{grid-template-columns:1fr}
+  .plan-card,.plan-wide{padding:22px}
+}
+
+.l{display:none}
+body[data-lang="en"] .l-en{display:inline}
+body[data-lang="fr"] .l-fr{display:inline}
+body[data-lang="ar"] .l-ar{display:inline}
+[hidden]{display:none !important}
+.view{display:block}
+html[dir="rtl"] .main-nav,html[dir="rtl"] .lang-switch{direction:rtl}
+</style>
+</head>
+<body data-lang="en" dir="ltr">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="#" data-view="index">
+      <span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 22h13a6 6 0 0 0 1.2-11.9A8 8 0 0 0 8.4 12 5 5 0 0 0 9 22z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 17.5h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M12 20.5h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+      <span class="brand-name">SOUINI<span>HOSTING</span></span>
+    </a>
+    <nav class="main-nav"><a href="#" data-view="index" class="active"><span class="l l-en">Home</span><span class="l l-fr">Accueil</span><span class="l l-ar">الرئيسية</span></a><a href="#" data-view="plans"><span class="l l-en">Hosting plans</span><span class="l l-fr">Offres</span><span class="l l-ar">الخطط</span></a><a href="#" data-view="about"><span class="l l-en">About</span><span class="l l-fr">A propos</span><span class="l l-ar">من نحن</span></a><a href="#" data-view="contact"><span class="l l-en">Contact</span><span class="l l-fr">Contact</span><span class="l l-ar">اتصل بنا</span></a></nav>
+    <div class="lang-switch"><a href="#" data-lang="en" class="active">EN</a><a href="#" data-lang="fr">FR</a><a href="#" data-lang="ar">AR</a></div>
+  </div>
+</header>
+<main id="main">
+<div class="lang-block" data-lang="en">
+<section class="view" data-view="index" data-title="SOUINIHOSTING | Cloud web hosting, VPS and dedicated servers">
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow">Cloud hosting, VPS and dedicated servers</p>
+      <h1>Cloud web hosting for launching or moving a site</h1>
+      <p class="lead">Simple web hosting for anyone launching or moving a site. StarterPlus from $3.92/mo, billed yearly at $47.00: 5 domains, 500 email accounts, multilingual control panel, 1-click installer, 99.9% uptime.</p>
+      <div class="hero-actions">
+        <a class="btn btn-solid" href="#" data-view="plans">See the plan</a>
+        <a class="btn btn-ghost" href="https://souini.online/" target="_blank" rel="noopener">Order on souini.online</a>
+      </div>
+    </div>
+    
+  <div class="plan-card">
+    <div class="plan-head">
+      <h3>StarterPlus</h3>
+      <div class="plan-price"><span class="amount">$3.92</span><span class="period">/mo</span></div>
+      <p class="plan-billing">Billed yearly at $47.00</p>
+    </div>
+    <ul class="plan-list"><li>5 hosted domains</li><li>Unlimited subdomains and parked domains</li><li>500 e-mail accounts</li><li>20 MySQL databases</li><li>Unlimited monthly traffic</li><li>Unlimited NVMe disk space</li><li>15 GB VPN traffic</li><li>99.9% server uptime</li></ul>
+    <a class="btn btn-solid" href="https://souini.online/" target="_blank" rel="noopener">Order on souini.online</a>
+  </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>What every StarterPlus account includes</h2>
+    <div class="grid three"><article class="card"><h3>ZFS cloud storage and mail</h3><p>Accounts run on ZFS cloud storage, with mail on the same platform.</p></article><article class="card"><h3>Multilingual control panel</h3><p>One panel for files, mail, databases, stats and domains, available in many languages.</p></article><article class="card"><h3>1-click installer and free themes</h3><p>Install apps and start a site in a few steps with the built-in installer and free themes.</p></article><article class="card"><h3>500 e-mail accounts</h3><p>Create up to 500 mailboxes on your hosted domains.</p></article><article class="card"><h3>20 MySQL databases</h3><p>InnoDB databases with PHP 4, 5, 7 or 8 selectable per account.</p></article><article class="card"><h3>Security and speed tools</h3><p>ModSecurity, shared SSL IPs and the platform's web accelerator tools.</p></article></div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap two-col">
+    <div>
+      <h2>Where your site lives</h2>
+      <p>Cloud hosting runs in four data centers: Chicago (US), Coventry (UK), Sofia (Bulgaria) and Sydney (Australia). The plan features and the price are the same in every location.</p>
+    </div>
+    <ul class="dc-list"><li>Chicago, US</li><li>Coventry, UK</li><li>Sofia, Bulgaria</li><li>Sydney, Australia</li></ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap two-col">
+    <div>
+      <h2>Who we host</h2>
+      <p>Small shops and online stores, bloggers, freelancers, small agencies, restaurants, clinics, teachers, photographers and anyone with a Facebook page who now needs a real site.</p>
+    </div>
+    <div>
+      <h2>VPS and dedicated servers</h2>
+      <p>When a shared plan is not enough, the same platform offers VPS and dedicated servers with a dedicated IP.</p>
+      <a class="link" href="#" data-view="plans">See the plan &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<section class="section cta-band">
+  <div class="wrap cta-inner">
+    <div>
+      <h2>Ready to order?</h2>
+      <p>Orders, renewals and the client area are handled on souini.online. Write to us first if you want help choosing a plan.</p>
+    </div>
+    <div class="cta-actions">
+      <a class="btn btn-solid" href="https://souini.online/" target="_blank" rel="noopener">Order on souini.online</a>
+      <a class="btn btn-ghost" href="#" data-view="contact">Contact us</a>
+    </div>
+  </div>
+</section>
+</section>
+<section class="view" data-view="plans" data-title="Hosting plans | SOUINIHOSTING">
+
+<section class="page-head">
+  <div class="wrap">
+    <h1>Hosting plans</h1>
+    <p class="lead">Cloud web hosting, VPS and dedicated servers from one platform. Prices are set by the platform, in US dollars.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Cloud web hosting</h2>
+    <p class="muted">The entry plan. Every feature below is included in the price.</p>
+    <div class="plan-wide">
+      <div class="plan-wide-head">
+        <div>
+          <h3>StarterPlus</h3>
+          <p class="plan-billing">Billed yearly at $47.00</p>
+        </div>
+        <div class="plan-price"><span class="amount">$3.92</span><span class="period">/mo</span></div>
+      </div>
+      <ul class="plan-list two"><li>5 hosted domains</li><li>Unlimited subdomains and parked domains</li><li>500 e-mail accounts</li><li>20 MySQL databases</li><li>Unlimited monthly traffic</li><li>Unlimited NVMe disk space</li><li>15 GB VPN traffic</li><li>99.9% server uptime</li></ul>
+      <p class="fineprint">Price set by our hosting platform, in US dollars, billed yearly.</p>
+      <div class="row-actions">
+        <a class="btn btn-solid" href="https://souini.online/" target="_blank" rel="noopener">Order on souini.online</a>
+        <a class="btn btn-ghost" href="https://souini.online/linux-cloud-web-hosting-services/compare-prices/" target="_blank" rel="noopener">Full plan list and comparison on souini.online</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap grid two">
+    <article class="card tall">
+      <h3>VPS</h3>
+      <p class="price-inline">$14.50/mo</p>
+      <ul class="plan-list"><li>2 CPU cores</li><li>4096 MB RAM</li><li>80 GB disk space</li><li>OpenVZ virtualization</li><li>Dedicated IP</li></ul>
+      <a class="link" href="https://souini.online/vps-web-hosting-services/openvz/" target="_blank" rel="noopener">souini.online &rarr;</a>
+    </article>
+    <article class="card tall">
+      <h3>Dedicated servers</h3>
+      <p class="price-inline">$76.00/mo</p>
+      <ul class="plan-list"><li>Xeon E3-1260L V5, 2.10 GHz, 4 cores</li><li>16 GB RAM</li><li>2 x 240 GB SSD</li><li>Dedicated IP</li></ul>
+      <a class="link" href="https://souini.online/" target="_blank" rel="noopener">souini.online &rarr;</a>
+    </article>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Domain names</h2>
+    <p>Domain registration and transfer are available with every cloud plan. The current price list for extensions is published on souini.online.</p>
+    <a class="link" href="https://souini.online/get-domains/" target="_blank" rel="noopener">See domain prices &rarr;</a>
+  </div>
+</section>
+</section>
+<section class="view" data-view="about" data-title="About SOUINIHOSTING | SOUINIHOSTING">
+
+<section class="page-head">
+  <div class="wrap">
+    <h1>About SOUINIHOSTING</h1>
+    <p class="lead">We sell and support cloud web hosting, VPS and dedicated servers. The servers, the control panel and the support desk come from the hosting platform we work with.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap grid two"><article class="card"><h3>What we do</h3><p>We help people and small businesses get a site online: choosing a plan, moving an existing site, setting up mail and keeping the account running.</p></article><article class="card"><h3>The platform behind it</h3><p>Hosting runs on 24-core servers with 64 GB RAM, ZFS cloud storage, ModSecurity and shared SSL IPs, with no overselling.</p></article><article class="card"><h3>Support</h3><p>Support is available 24/7 through the platform's help desk, and by e-mail through our sales address.</p></article><article class="card"><h3>Where we are</h3><p>SOUINIHOSTING is based in Morocco and sells to customers worldwide.</p></article></div>
+</section>
+
+<section class="section alt">
+  <div class="wrap cta-inner">
+    <div>
+      <h2>Ready to order?</h2>
+      <p>Orders, renewals and the client area are handled on souini.online. Write to us first if you want help choosing a plan.</p>
+    </div>
+    <div class="cta-actions">
+      <a class="btn btn-solid" href="#" data-view="contact">Contact us</a>
+      <a class="btn btn-ghost" href="#" data-view="plans">See the plan</a>
+    </div>
+  </div>
+</section>
+</section>
+<section class="view" data-view="contact" data-title="Contact us | SOUINIHOSTING">
+
+<section class="page-head">
+  <div class="wrap">
+    <h1>Contact us</h1>
+    <p class="lead">Questions about a plan, a migration or an existing account? Write to us and we will answer.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap grid two">
+    <article class="card tall">
+      <h3>Sales and general questions</h3>
+      <p><a class="big-mail" href="mailto:sales@souini.online">sales@souini.online</a></p>
+    </article>
+    <article class="card tall">
+      <h3>Sales phone lines</h3>
+      <ul class="phone-list"><li><span class="label">US (toll free)</span><a href="tel:+1-855-211-0932">+1-855-211-0932</a></li><li><span class="label">International</span><a href="tel:+1-727-546-4678">+1-727-546-4678</a></li><li><span class="label">UK</span><a href="tel:+44-20-3695-1294">+44-20-3695-1294</a></li><li><span class="label">AU</span><a href="tel:+61-2-8417-2372">+61-2-8417-2372</a></li></ul>
+      <p class="fineprint">The lines below are the ones published on souini.online.</p>
+    </article>
+    <article class="card tall">
+      <h3>Existing accounts</h3>
+      <p>For billing, renewals and account changes, sign in to the client area on souini.online.</p>
+      <a class="link" href="https://souini.online/" target="_blank" rel="noopener">Open souini.online &rarr;</a>
+    </article>
+  </div>
+</section>
+</section>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div>
+      <div class="brand-name small">SOUINI<span>HOSTING</span></div>
+      <p class="muted">Cloud web hosting, VPS and dedicated servers.</p>
+    </div>
+    <div>
+      <h4>Pages</h4>
+      <ul><li><a href="#" data-view="index">Home</a></li><li><a href="#" data-view="plans">Hosting plans</a></li><li><a href="#" data-view="about">About</a></li><li><a href="#" data-view="contact">Contact</a></li></ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:sales@souini.online">sales@souini.online</a></li>
+        <li><a href="https://souini.online/" target="_blank" rel="noopener">souini.online</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Language</h4>
+      <ul><li><a href="#" data-lang="en">EN</a></li><li><a href="#" data-lang="fr">FR</a></li><li><a href="#" data-lang="ar">AR</a></li></ul>
+    </div>
+  </div>
+  <div class="wrap foot-legal">
+    <p>Prices and plan features are set by our hosting platform and shown in US dollars. Orders and billing are handled on souini.online.</p>
+    <p>&copy; 2026 SOUINIHOSTING. All rights reserved.</p>
+  </div>
+</footer>
+</div>
+<div class="lang-block" data-lang="fr">
+<section class="view" data-view="index" data-title="SOUINIHOSTING | Hebergement cloud, VPS et serveurs dedies">
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow">Hebergement cloud, VPS et serveurs dedies</p>
+      <h1>Hebergement cloud pour lancer ou deplacer un site</h1>
+      <p class="lead">Hebergement web simple pour lancer ou deplacer un site. StarterPlus a partir de 3,92 $/mois, facture 47,00 $ par an : 5 domaines, 500 comptes e-mail, panneau multilingue, installation en 1 clic, 99,9 % de disponibilite.</p>
+      <div class="hero-actions">
+        <a class="btn btn-solid" href="#" data-view="plans">Voir l'offre</a>
+        <a class="btn btn-ghost" href="https://souini.online/" target="_blank" rel="noopener">Commander sur souini.online</a>
+      </div>
+    </div>
+    
+  <div class="plan-card">
+    <div class="plan-head">
+      <h3>StarterPlus</h3>
+      <div class="plan-price"><span class="amount">3,92 $</span><span class="period">/mois</span></div>
+      <p class="plan-billing">Facture 47,00 $ par an</p>
+    </div>
+    <ul class="plan-list"><li>5 domaines heberges</li><li>Sous-domaines et domaines parques illimites</li><li>500 comptes e-mail</li><li>20 bases MySQL</li><li>Trafic mensuel illimite</li><li>Espace disque NVMe illimite</li><li>15 Go de trafic VPN</li><li>99,9 % de disponibilite</li></ul>
+    <a class="btn btn-solid" href="https://souini.online/" target="_blank" rel="noopener">Commander sur souini.online</a>
+  </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Ce que comprend chaque compte StarterPlus</h2>
+    <div class="grid three"><article class="card"><h3>Stockage et mail sur ZFS</h3><p>Les comptes tournent sur du stockage cloud ZFS, avec le mail sur la meme plateforme.</p></article><article class="card"><h3>Panneau de controle multilingue</h3><p>Un seul panneau pour les fichiers, le mail, les bases de donnees, les statistiques et les domaines.</p></article><article class="card"><h3>Installateur en 1 clic et themes gratuits</h3><p>Installez des applications et lancez un site en quelques etapes.</p></article><article class="card"><h3>500 comptes e-mail</h3><p>Creez jusqu'a 500 boites mail sur vos domaines heberges.</p></article><article class="card"><h3>20 bases MySQL</h3><p>Bases InnoDB, avec PHP 4, 5, 7 ou 8 au choix par compte.</p></article><article class="card"><h3>Securite et vitesse</h3><p>ModSecurity, IP SSL partagees et les outils d'acceleration de la plateforme.</p></article></div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap two-col">
+    <div>
+      <h2>Ou se trouve votre site</h2>
+      <p>L'hebergement cloud tourne dans quatre centres de donnees : Chicago (US), Coventry (UK), Sofia (Bulgarie) et Sydney (Australie). Les fonctions et le prix sont les memes dans chaque centre.</p>
+    </div>
+    <ul class="dc-list"><li>Chicago, US</li><li>Coventry, UK</li><li>Sofia, Bulgarie</li><li>Sydney, Australie</li></ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap two-col">
+    <div>
+      <h2>Qui nous hebergeons</h2>
+      <p>Petits commerces et boutiques en ligne, blogueurs, freelances, petites agences, restaurants, cabinets, enseignants, photographes et toute personne qui a une page Facebook et veut maintenant un vrai site.</p>
+    </div>
+    <div>
+      <h2>VPS et serveurs dedies</h2>
+      <p>Quand une offre mutualisee ne suffit plus, la meme plateforme propose des VPS et des serveurs dedies avec IP dediee.</p>
+      <a class="link" href="#" data-view="plans">Voir l'offre &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<section class="section cta-band">
+  <div class="wrap cta-inner">
+    <div>
+      <h2>Pret a commander ?</h2>
+      <p>Les commandes, les renouvellements et l'espace client sont geres sur souini.online. Ecrivez-nous d'abord si vous voulez de l'aide pour choisir.</p>
+    </div>
+    <div class="cta-actions">
+      <a class="btn btn-solid" href="https://souini.online/" target="_blank" rel="noopener">Commander sur souini.online</a>
+      <a class="btn btn-ghost" href="#" data-view="contact">Nous contacter</a>
+    </div>
+  </div>
+</section>
+</section>
+<section class="view" data-view="plans" data-title="Offres d'hebergement | SOUINIHOSTING">
+
+<section class="page-head">
+  <div class="wrap">
+    <h1>Offres d'hebergement</h1>
+    <p class="lead">Hebergement cloud, VPS et serveurs dedies sur une seule plateforme. Les prix sont fixes par la plateforme, en dollars US.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Hebergement cloud</h2>
+    <p class="muted">L'offre d'entree. Toutes les fonctions ci-dessous sont comprises dans le prix.</p>
+    <div class="plan-wide">
+      <div class="plan-wide-head">
+        <div>
+          <h3>StarterPlus</h3>
+          <p class="plan-billing">Facture 47,00 $ par an</p>
+        </div>
+        <div class="plan-price"><span class="amount">3,92 $</span><span class="period">/mois</span></div>
+      </div>
+      <ul class="plan-list two"><li>5 domaines heberges</li><li>Sous-domaines et domaines parques illimites</li><li>500 comptes e-mail</li><li>20 bases MySQL</li><li>Trafic mensuel illimite</li><li>Espace disque NVMe illimite</li><li>15 Go de trafic VPN</li><li>99,9 % de disponibilite</li></ul>
+      <p class="fineprint">Prix fixe par notre plateforme d'hebergement, en dollars US, facture annuellement.</p>
+      <div class="row-actions">
+        <a class="btn btn-solid" href="https://souini.online/" target="_blank" rel="noopener">Commander sur souini.online</a>
+        <a class="btn btn-ghost" href="https://souini.online/linux-cloud-web-hosting-services/compare-prices/" target="_blank" rel="noopener">Liste complete et comparaison sur souini.online</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap grid two">
+    <article class="card tall">
+      <h3>VPS</h3>
+      <p class="price-inline">14,50 $/mois</p>
+      <ul class="plan-list"><li>2 coeurs CPU</li><li>4096 Mo de RAM</li><li>80 Go d'espace disque</li><li>Virtualisation OpenVZ</li><li>IP dediee</li></ul>
+      <a class="link" href="https://souini.online/vps-web-hosting-services/openvz/" target="_blank" rel="noopener">souini.online &rarr;</a>
+    </article>
+    <article class="card tall">
+      <h3>Serveurs dedies</h3>
+      <p class="price-inline">76,00 $/mois</p>
+      <ul class="plan-list"><li>Xeon E3-1260L V5, 2,10 GHz, 4 coeurs</li><li>16 Go de RAM</li><li>2 x 240 Go SSD</li><li>IP dediee</li></ul>
+      <a class="link" href="https://souini.online/" target="_blank" rel="noopener">souini.online &rarr;</a>
+    </article>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Noms de domaine</h2>
+    <p>L'enregistrement et le transfert de domaine sont disponibles avec chaque offre cloud. La liste des prix par extension est publiee sur souini.online.</p>
+    <a class="link" href="https://souini.online/get-domains/" target="_blank" rel="noopener">Voir les prix des domaines &rarr;</a>
+  </div>
+</section>
+</section>
+<section class="view" data-view="about" data-title="A propos de SOUINIHOSTING | SOUINIHOSTING">
+
+<section class="page-head">
+  <div class="wrap">
+    <h1>A propos de SOUINIHOSTING</h1>
+    <p class="lead">Nous vendons et accompagnons l'hebergement cloud, les VPS et les serveurs dedies. Les serveurs, le panneau de controle et le support viennent de la plateforme avec laquelle nous travaillons.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap grid two"><article class="card"><h3>Ce que nous faisons</h3><p>Nous aidons les particuliers et les petites entreprises a mettre un site en ligne : choisir une offre, deplacer un site existant, configurer le mail et garder le compte en marche.</p></article><article class="card"><h3>La plateforme derriere</h3><p>L'hebergement tourne sur des serveurs 24 coeurs avec 64 Go de RAM, du stockage cloud ZFS, ModSecurity et des IP SSL partagees, sans survente.</p></article><article class="card"><h3>Support</h3><p>Le support est disponible 24h/24 via le help desk de la plateforme, et par e-mail a notre adresse commerciale.</p></article><article class="card"><h3>Ou nous sommes</h3><p>SOUINIHOSTING est base au Maroc et vend dans le monde entier.</p></article></div>
+</section>
+
+<section class="section alt">
+  <div class="wrap cta-inner">
+    <div>
+      <h2>Pret a commander ?</h2>
+      <p>Les commandes, les renouvellements et l'espace client sont geres sur souini.online. Ecrivez-nous d'abord si vous voulez de l'aide pour choisir.</p>
+    </div>
+    <div class="cta-actions">
+      <a class="btn btn-solid" href="#" data-view="contact">Nous contacter</a>
+      <a class="btn btn-ghost" href="#" data-view="plans">Voir l'offre</a>
+    </div>
+  </div>
+</section>
+</section>
+<section class="view" data-view="contact" data-title="Nous contacter | SOUINIHOSTING">
+
+<section class="page-head">
+  <div class="wrap">
+    <h1>Nous contacter</h1>
+    <p class="lead">Une question sur une offre, une migration ou un compte existant ? Ecrivez-nous.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap grid two">
+    <article class="card tall">
+      <h3>Commercial et questions generales</h3>
+      <p><a class="big-mail" href="mailto:sales@souini.online">sales@souini.online</a></p>
+    </article>
+    <article class="card tall">
+      <h3>Lignes telephoniques commerciales</h3>
+      <ul class="phone-list"><li><span class="label">US (toll free)</span><a href="tel:+1-855-211-0932">+1-855-211-0932</a></li><li><span class="label">International</span><a href="tel:+1-727-546-4678">+1-727-546-4678</a></li><li><span class="label">UK</span><a href="tel:+44-20-3695-1294">+44-20-3695-1294</a></li><li><span class="label">AU</span><a href="tel:+61-2-8417-2372">+61-2-8417-2372</a></li></ul>
+      <p class="fineprint">Les numeros ci-dessous sont ceux publies sur souini.online.</p>
+    </article>
+    <article class="card tall">
+      <h3>Comptes existants</h3>
+      <p>Pour la facturation, les renouvellements et les changements de compte, connectez-vous a l'espace client sur souini.online.</p>
+      <a class="link" href="https://souini.online/" target="_blank" rel="noopener">Ouvrir souini.online &rarr;</a>
+    </article>
+  </div>
+</section>
+</section>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div>
+      <div class="brand-name small">SOUINI<span>HOSTING</span></div>
+      <p class="muted">Hebergement cloud, VPS et serveurs dedies.</p>
+    </div>
+    <div>
+      <h4>Pages</h4>
+      <ul><li><a href="#" data-view="index">Accueil</a></li><li><a href="#" data-view="plans">Offres</a></li><li><a href="#" data-view="about">A propos</a></li><li><a href="#" data-view="contact">Contact</a></li></ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:sales@souini.online">sales@souini.online</a></li>
+        <li><a href="https://souini.online/" target="_blank" rel="noopener">souini.online</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Langue</h4>
+      <ul><li><a href="#" data-lang="en">EN</a></li><li><a href="#" data-lang="fr">FR</a></li><li><a href="#" data-lang="ar">AR</a></li></ul>
+    </div>
+  </div>
+  <div class="wrap foot-legal">
+    <p>Les prix et les fonctions des offres sont fixes par notre plateforme d'hebergement et affiches en dollars US. Les commandes et la facturation sont gerees sur souini.online.</p>
+    <p>&copy; 2026 SOUINIHOSTING. Tous droits reserves.</p>
+  </div>
+</footer>
+</div>
+<div class="lang-block" data-lang="ar">
+<section class="view" data-view="index" data-title="SOUINIHOSTING | استضافة سحابية وخوادم VPS ومخصصة">
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow">استضافة سحابية وخوادم VPS ومخصصة</p>
+      <h1>استضافة سحابية لإطلاق موقعك أو نقله</h1>
+      <p class="lead">استضافة ويب بسيطة لكل من يريد إطلاق موقع أو نقله. خطة StarterPlus ابتداءً من 3.92 دولار شهرياً، تُفوتر 47.00 دولاراً سنوياً: 5 نطاقات، 500 حساب بريد، لوحة تحكم متعددة اللغات، تثبيت بنقرة واحدة، ونسبة تشغيل 99.9%.</p>
+      <div class="hero-actions">
+        <a class="btn btn-solid" href="#" data-view="plans">اطلع على الخطة</a>
+        <a class="btn btn-ghost" href="https://souini.online/" target="_blank" rel="noopener">اطلب من souini.online</a>
+      </div>
+    </div>
+    
+  <div class="plan-card">
+    <div class="plan-head">
+      <h3>StarterPlus</h3>
+      <div class="plan-price"><span class="amount">3.92 $</span><span class="period">/شهرياً</span></div>
+      <p class="plan-billing">تُفوتر 47.00 دولاراً سنوياً</p>
+    </div>
+    <ul class="plan-list"><li>5 نطاقات مستضافة</li><li>نطاقات فرعية ونطاقات موقوفة بلا حدود</li><li>500 حساب بريد إلكتروني</li><li>20 قاعدة بيانات MySQL</li><li>ترافيك شهري بلا حدود</li><li>مساحة تخزين NVMe بلا حدود</li><li>15 غيغابايت ترافيك VPN</li><li>نسبة تشغيل 99.9%</li></ul>
+    <a class="btn btn-solid" href="https://souini.online/" target="_blank" rel="noopener">اطلب من souini.online</a>
+  </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>ما يشمله كل حساب StarterPlus</h2>
+    <div class="grid three"><article class="card"><h3>تخزين وبريد على ZFS</h3><p>الحسابات تعمل على تخزين سحابي ZFS، والبريد على نفس المنصة.</p></article><article class="card"><h3>لوحة تحكم متعددة اللغات</h3><p>لوحة واحدة للملفات والبريد وقواعد البيانات والإحصائيات والنطاقات.</p></article><article class="card"><h3>مثبّت بنقرة واحدة وقوالب مجانية</h3><p>ثبّت التطبيقات وأطلق موقعك في خطوات قليلة.</p></article><article class="card"><h3>500 حساب بريد</h3><p>أنشئ حتى 500 صندوق بريد على نطاقاتك المستضافة.</p></article><article class="card"><h3>20 قاعدة بيانات MySQL</h3><p>قواعد InnoDB، مع اختيار PHP 4 أو 5 أو 7 أو 8 لكل حساب.</p></article><article class="card"><h3>أدوات حماية وسرعة</h3><p>ModSecurity وعناوين SSL مشتركة وأدوات تسريع الموقع.</p></article></div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap two-col">
+    <div>
+      <h2>أين يُستضاف موقعك</h2>
+      <p>الاستضافة السحابية تعمل في أربعة مراكز بيانات: شيكاغو (الولايات المتحدة)، كوفنتري (المملكة المتحدة)، صوفيا (بلغاريا) وسيدني (أستراليا). الميزات والسعر نفسهان في كل مركز.</p>
+    </div>
+    <ul class="dc-list"><li>شيكاغو، الولايات المتحدة</li><li>كوفنتري، المملكة المتحدة</li><li>صوفيا، بلغاريا</li><li>سيدني، أستراليا</li></ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap two-col">
+    <div>
+      <h2>من نستضيف</h2>
+      <p>المتاجر الصغيرة والمتاجر الإلكترونية، المدونون، المستقلون، الوكالات الصغيرة، المطاعم، العيادات، الأساتذة، المصورون، وكل من لديه صفحة على فيسبوك ويحتاج الآن موقعاً حقيقياً.</p>
+    </div>
+    <div>
+      <h2>خوادم VPS ومخصصة</h2>
+      <p>حين لا تكفي الخطة المشتركة، توفر نفس المنصة خوادم VPS وخوادم مخصصة مع عنوان IP خاص.</p>
+      <a class="link" href="#" data-view="plans">اطلع على الخطة &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<section class="section cta-band">
+  <div class="wrap cta-inner">
+    <div>
+      <h2>جاهز للطلب؟</h2>
+      <p>الطلبات والتجديد ومنطقة العميل تُدار على souini.online. راسلنا أولاً إن أردت مساعدة في اختيار الخطة.</p>
+    </div>
+    <div class="cta-actions">
+      <a class="btn btn-solid" href="https://souini.online/" target="_blank" rel="noopener">اطلب من souini.online</a>
+      <a class="btn btn-ghost" href="#" data-view="contact">اتصل بنا</a>
+    </div>
+  </div>
+</section>
+</section>
+<section class="view" data-view="plans" data-title="خطط الاستضافة | SOUINIHOSTING">
+
+<section class="page-head">
+  <div class="wrap">
+    <h1>خطط الاستضافة</h1>
+    <p class="lead">استضافة سحابية وخوادم VPS ومخصصة من منصة واحدة. الأسعار تحددها المنصة بالدولار الأمريكي.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>استضافة سحابية</h2>
+    <p class="muted">الخطة الأولى. كل الميزات أدناه مشمولة في السعر.</p>
+    <div class="plan-wide">
+      <div class="plan-wide-head">
+        <div>
+          <h3>StarterPlus</h3>
+          <p class="plan-billing">تُفوتر 47.00 دولاراً سنوياً</p>
+        </div>
+        <div class="plan-price"><span class="amount">3.92 $</span><span class="period">/شهرياً</span></div>
+      </div>
+      <ul class="plan-list two"><li>5 نطاقات مستضافة</li><li>نطاقات فرعية ونطاقات موقوفة بلا حدود</li><li>500 حساب بريد إلكتروني</li><li>20 قاعدة بيانات MySQL</li><li>ترافيك شهري بلا حدود</li><li>مساحة تخزين NVMe بلا حدود</li><li>15 غيغابايت ترافيك VPN</li><li>نسبة تشغيل 99.9%</li></ul>
+      <p class="fineprint">السعر تحدده منصة الاستضافة التي نعمل معها، بالدولار الأمريكي، ويُفوتر سنوياً.</p>
+      <div class="row-actions">
+        <a class="btn btn-solid" href="https://souini.online/" target="_blank" rel="noopener">اطلب من souini.online</a>
+        <a class="btn btn-ghost" href="https://souini.online/linux-cloud-web-hosting-services/compare-prices/" target="_blank" rel="noopener">قائمة الخطط الكاملة والمقارنة على souini.online</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap grid two">
+    <article class="card tall">
+      <h3>VPS</h3>
+      <p class="price-inline">14.50 $/شهرياً</p>
+      <ul class="plan-list"><li>معالجان (2 cores)</li><li>4096 ميغابايت ذاكرة</li><li>80 غيغابايت مساحة</li><li>افتراضية OpenVZ</li><li>عنوان IP خاص</li></ul>
+      <a class="link" href="https://souini.online/vps-web-hosting-services/openvz/" target="_blank" rel="noopener">souini.online &rarr;</a>
+    </article>
+    <article class="card tall">
+      <h3>خوادم مخصصة</h3>
+      <p class="price-inline">76.00 $/شهرياً</p>
+      <ul class="plan-list"><li>Xeon E3-1260L V5 بسرعة 2.10 غيغاهرتز، 4 أنوية</li><li>16 غيغابايت ذاكرة</li><li>2 × 240 غيغابايت SSD</li><li>عنوان IP خاص</li></ul>
+      <a class="link" href="https://souini.online/" target="_blank" rel="noopener">souini.online &rarr;</a>
+    </article>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>أسماء النطاقات</h2>
+    <p>تسجيل النطاقات ونقلها متاح مع كل خطة سحابية. قائمة أسعار الامتدادات منشورة على souini.online.</p>
+    <a class="link" href="https://souini.online/get-domains/" target="_blank" rel="noopener">اطلع على أسعار النطاقات &rarr;</a>
+  </div>
+</section>
+</section>
+<section class="view" data-view="about" data-title="عن SOUINIHOSTING | SOUINIHOSTING">
+
+<section class="page-head">
+  <div class="wrap">
+    <h1>عن SOUINIHOSTING</h1>
+    <p class="lead">نبيع وندعم الاستضافة السحابية وخوادم VPS والخوادم المخصصة. الخوادم ولوحة التحكم والدعم تأتي من منصة الاستضافة التي نعمل معها.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap grid two"><article class="card"><h3>ما نقوم به</h3><p>نساعد الأفراد والمشاريع الصغيرة على إطلاق موقعهم: اختيار الخطة، نقل موقع قائم، إعداد البريد، ومتابعة الحساب.</p></article><article class="card"><h3>المنصة وراء الخدمة</h3><p>الاستضافة تعمل على خوادم بـ24 نواة و64 غيغابايت ذاكرة، وتخزين سحابي ZFS، وModSecurity، وعناوين SSL مشتركة، وبلا بيع مفرط (no overselling).</p></article><article class="card"><h3>الدعم</h3><p>الدعم متاح على مدار الساعة عبر مكتب المساعدة في المنصة، وبالبريد الإلكتروني عبر عنوان المبيعات.</p></article><article class="card"><h3>أين نحن</h3><p>SOUINIHOSTING مقرها المغرب وتبيع لعملاء في العالم كله.</p></article></div>
+</section>
+
+<section class="section alt">
+  <div class="wrap cta-inner">
+    <div>
+      <h2>جاهز للطلب؟</h2>
+      <p>الطلبات والتجديد ومنطقة العميل تُدار على souini.online. راسلنا أولاً إن أردت مساعدة في اختيار الخطة.</p>
+    </div>
+    <div class="cta-actions">
+      <a class="btn btn-solid" href="#" data-view="contact">اتصل بنا</a>
+      <a class="btn btn-ghost" href="#" data-view="plans">اطلع على الخطة</a>
+    </div>
+  </div>
+</section>
+</section>
+<section class="view" data-view="contact" data-title="اتصل بنا | SOUINIHOSTING">
+
+<section class="page-head">
+  <div class="wrap">
+    <h1>اتصل بنا</h1>
+    <p class="lead">سؤال عن خطة أو نقل موقع أو حساب قائم؟ راسلنا وسنجيبك.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap grid two">
+    <article class="card tall">
+      <h3>المبيعات والأسئلة العامة</h3>
+      <p><a class="big-mail" href="mailto:sales@souini.online">sales@souini.online</a></p>
+    </article>
+    <article class="card tall">
+      <h3>أرقام المبيعات</h3>
+      <ul class="phone-list"><li><span class="label">US (toll free)</span><a href="tel:+1-855-211-0932">+1-855-211-0932</a></li><li><span class="label">International</span><a href="tel:+1-727-546-4678">+1-727-546-4678</a></li><li><span class="label">UK</span><a href="tel:+44-20-3695-1294">+44-20-3695-1294</a></li><li><span class="label">AU</span><a href="tel:+61-2-8417-2372">+61-2-8417-2372</a></li></ul>
+      <p class="fineprint">الأرقام أدناه هي المنشورة على souini.online.</p>
+    </article>
+    <article class="card tall">
+      <h3>الحسابات القائمة</h3>
+      <p>للفواتير والتجديد وتغييرات الحساب، سجّل الدخول إلى منطقة العميل على souini.online.</p>
+      <a class="link" href="https://souini.online/" target="_blank" rel="noopener">فتح souini.online &rarr;</a>
+    </article>
+  </div>
+</section>
+</section>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div>
+      <div class="brand-name small">SOUINI<span>HOSTING</span></div>
+      <p class="muted">استضافة سحابية وخوادم VPS ومخصصة.</p>
+    </div>
+    <div>
+      <h4>الصفحات</h4>
+      <ul><li><a href="#" data-view="index">الرئيسية</a></li><li><a href="#" data-view="plans">الخطط</a></li><li><a href="#" data-view="about">من نحن</a></li><li><a href="#" data-view="contact">اتصل بنا</a></li></ul>
+    </div>
+    <div>
+      <h4>التواصل</h4>
+      <ul>
+        <li><a href="mailto:sales@souini.online">sales@souini.online</a></li>
+        <li><a href="https://souini.online/" target="_blank" rel="noopener">souini.online</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>اللغة</h4>
+      <ul><li><a href="#" data-lang="en">EN</a></li><li><a href="#" data-lang="fr">FR</a></li><li><a href="#" data-lang="ar">AR</a></li></ul>
+    </div>
+  </div>
+  <div class="wrap foot-legal">
+    <p>الأسعار وميزات الخطط تحددها منصة الاستضافة التي نعمل معها وتُعرض بالدولار الأمريكي. الطلبات والفواتير تُدار على souini.online.</p>
+    <p>&copy; 2026 SOUINIHOSTING. جميع الحقوق محفوظة.</p>
+  </div>
+</footer>
+</div>
+</main>
+<script>
+(function(){
+  var LANGS=['en','fr','ar'], VIEWS=['index','plans','about','contact'];
+  function parse(){
+    var h=(location.hash||'').replace(/^#/,'');
+    var p=h.split('/');
+    return {lang:p[0]||'en', view:p[1]||'index'};
+  }
+  function render(){
+    var s=parse();
+    if(LANGS.indexOf(s.lang)<0){s.lang='en';}
+    if(VIEWS.indexOf(s.view)<0){s.view='index';}
+    document.body.setAttribute('data-lang',s.lang);
+    document.body.setAttribute('dir', s.lang==='ar'?'rtl':'ltr');
+    var blocks=document.querySelectorAll('.lang-block');
+    for(var i=0;i<blocks.length;i++){
+      blocks[i].hidden = blocks[i].getAttribute('data-lang')!==s.lang;
+    }
+    var blk=document.querySelector('.lang-block[data-lang="'+s.lang+'"]');
+    if(blk){
+      var vs=blk.querySelectorAll('.view');
+      for(var j=0;j<vs.length;j++){
+        var on=vs[j].getAttribute('data-view')===s.view;
+        vs[j].hidden=!on;
+        if(on){document.title=vs[j].getAttribute('data-title')||document.title;}
+      }
+    }
+    var nav=document.querySelectorAll('.main-nav a');
+    for(var k=0;k<nav.length;k++){
+      nav[k].classList.toggle('active', nav[k].getAttribute('data-view')===s.view);
+    }
+    var ls=document.querySelectorAll('.lang-switch a');
+    for(var m=0;m<ls.length;m++){
+      ls[m].classList.toggle('active', ls[m].getAttribute('data-lang')===s.lang);
+    }
+    window.scrollTo(0,0);
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest?e.target.closest('a[data-view],a[data-lang]'):null;
+    if(!a){return;}
+    e.preventDefault();
+    var s=parse();
+    if(LANGS.indexOf(s.lang)<0){s.lang='en';}
+    if(VIEWS.indexOf(s.view)<0){s.view='index';}
+    if(a.getAttribute('data-view')){s.view=a.getAttribute('data-view');}
+    if(a.getAttribute('data-lang')){s.lang=a.getAttribute('data-lang');}
+    if(('#'+s.lang+'/'+s.view)===location.hash){render();}else{location.hash=s.lang+'/'+s.view;}
+  });
+  window.addEventListener('hashchange',render);
+  render();
+})();
+</script>
+</body>
+</html>
