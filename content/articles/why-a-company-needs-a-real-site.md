@@ -3,6 +3,7 @@ title: A Facebook page is not a website: what a small business loses
 description: A page on a social network is rented space. A site on your own domain is the one place you control: your address, your prices, your archive, your e-mail.
 date: 2026-12-08
 lang: en
+image: /img/blog/shop.jpg
 ---
 
 A social page is useful for reach. It is a bad home for a business. You do not own the address, you do not set the rules, and the archive disappears when the algorithm changes.
