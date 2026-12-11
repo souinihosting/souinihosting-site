@@ -3,6 +3,7 @@ title: A business email address on your own domain: what it takes
 description: Why sales@yourcompany reads differently from a free mailbox, how mail on a domain actually works, and the steps to set it up without losing messages.
 date: 2026-12-11
 lang: en
+image: /img/blog/email.jpg
 ---
 
 A customer who writes to a free mailbox is talking to a person. A customer who writes to an address on your domain is talking to a business. That difference is worth more than most small companies expect, and setting it up is simpler than it sounds.
