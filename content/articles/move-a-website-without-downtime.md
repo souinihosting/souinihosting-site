@@ -3,6 +3,7 @@ title: Moving a website to new hosting without downtime
 description: A short, practical order of operations for moving a site: copy the files, copy the database, test on the new server, then switch DNS and wait for propagation.
 date: 2026-12-09
 lang: en
+image: /img/blog/move.jpg
 ---
 
 A move goes wrong when DNS is switched before the new server is ready. Do it in this order and the site stays up.
