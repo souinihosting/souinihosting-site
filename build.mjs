@@ -100,6 +100,7 @@ function readArticles() {
     return {
       slug, lang: meta.lang || "en", title: meta.title || slug,
       description: meta.description || "", date: meta.date || "2026-01-01",
+      image: meta.image || "",
       html: markdown(body),
     };
   }).sort((a, b) => (a.date < b.date ? 1 : -1));
@@ -281,8 +282,10 @@ function articlePage(article, all) {
   const t = COPY[article.lang];
   const related = all.filter((a) => a.lang === article.lang && a.slug !== article.slug).slice(0, 3);
   const jsonld = JSON.stringify({ "@context": "https://schema.org", "@type": "Article", headline: article.title, description: article.description, datePublished: article.date, author: { "@type": "Organization", name: "SOUINIHOSTING" }, publisher: { "@type": "Organization", name: "SOUINIHOSTING" }, mainEntityOfPage: SITE + "/blog/" + article.slug + "/" });
+  const cover = article.image ? `<figure class="article-cover"><img src="${esc(article.image)}" alt="${esc(article.title)}" width="1200" height="675" decoding="async"></figure>` : "";
   const body = `<section class="page-head"><div class="wrap"><p class="article-date">${esc(article.date)}</p><h1>${esc(article.title)}</h1><p class="lead">${esc(article.description)}</p></div></section>
-<section class="section"><div class="wrap article-body">${article.html}
+<section class="section"><div class="wrap article-body">${cover}
+${article.html}
 <p style="margin-top:34px"><a class="link" href="/blog/">&larr; ${esc(BLOG_TITLE[article.lang])}</a></p></div></section>
 ${related.length ? `<section class="section alt"><div class="wrap"><h2>${esc(ARTICLES_LABEL[article.lang])}</h2>${articleList(article.lang, related)}</div></section>` : ""}`;
   return `<!doctype html>
@@ -297,6 +300,7 @@ ${related.length ? `<section class="section alt"><div class="wrap"><h2>${esc(ART
 <meta property="og:title" content="${esc(article.title)}">
 <meta property="og:description" content="${esc(article.description)}">
 <meta property="og:type" content="article">
+${article.image ? `<meta property="og:image" content="${SITE}${esc(article.image)}">` : ""}
 <meta property="article:published_time" content="${esc(article.date)}">
 <meta name="theme-color" content="#0a2540">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -316,7 +320,7 @@ ${footer(article.lang)}
 }
 
 function blogIndex(articles) {
-  const rows = articles.map((a) => `<article class="card article-card"><p class="article-date">${esc(a.date)}</p><h3><a href="/blog/${a.slug}/">${esc(a.title)}</a></h3><p>${esc(a.description)}</p><a class="link" href="/blog/${a.slug}/">Read the article &rarr;</a></article>`).join("");
+  const rows = articles.map((a) => `<article class="card article-card">${a.image ? `<img class="card-thumb" src="${esc(a.image)}" alt="" width="1200" height="675" loading="lazy" decoding="async">` : ""}<p class="article-date">${esc(a.date)}</p><h3><a href="/blog/${a.slug}/">${esc(a.title)}</a></h3><p>${esc(a.description)}</p><a class="link" href="/blog/${a.slug}/">Read the article &rarr;</a></article>`).join("");
   return `<!doctype html>
 <html lang="en" dir="ltr">
 <head>
@@ -349,6 +353,21 @@ function writeFile(rel, content) {
   fs.writeFileSync(full, content);
 }
 
+function writeImages() {
+  const src = path.join("assets", "blog");
+  if (!fs.existsSync(src)) return;
+  const out = path.join("dist", "img", "blog");
+  fs.mkdirSync(out, { recursive: true });
+  for (const f of fs.readdirSync(src)) {
+    if (f.endsWith(".b64")) {
+      const data = fs.readFileSync(path.join(src, f), "utf8").replace(/\s+/g, "");
+      fs.writeFileSync(path.join(out, f.replace(/\.b64$/, "")), Buffer.from(data, "base64"));
+    } else if (/\.(jpe?g|png|webp|svg)$/i.test(f)) {
+      fs.copyFileSync(path.join(src, f), path.join(out, f));
+    }
+  }
+}
+
 function main() {
   fs.rmSync("dist", { recursive: true, force: true });
   const articles = readArticles();
@@ -367,6 +386,7 @@ function main() {
     writeFile("blog/" + a.slug + "/index.html", articlePage(a, articles));
     urls.push("blog/" + a.slug + "/");
   }
+  writeImages();
   writeFile("styles.css", fs.readFileSync("styles.css", "utf8"));
   writeFile("favicon.svg", FAVICON);
   writeFile("robots.txt", "User-agent: *\nAllow: /\n\nSitemap: " + SITE + "/sitemap.xml\n");
