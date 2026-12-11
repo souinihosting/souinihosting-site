@@ -3,6 +3,7 @@ title: Choisir un nom de domaine : les règles qui évitent de le regretter
 description: Extension, longueur, prononciation, historique du domaine et propriétaire du compte : ce qu'il faut vérifier avant d'enregistrer le nom de votre entreprise.
 date: 2026-12-11
 lang: fr
+image: /img/blog/domain.jpg
 ---
 
 Le nom de domaine est la seule adresse que vos clients retiendront. Il vous suit sur vos cartes de visite, vos factures, votre signature e-mail et votre devanture. Le changer plus tard coûte des clients et du référencement. Autant le choisir correctement la première fois.
