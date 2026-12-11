@@ -3,6 +3,7 @@ title: How to choose a web hosting plan without overpaying
 description: What to look at before you buy hosting: disk and traffic limits, mail accounts, databases, the control panel, and the price you actually pay in year one.
 date: 2026-12-10
 lang: en
+image: /img/blog/hosting.jpg
 ---
 
 Most people buy more hosting than they need. A small site with a few hundred visitors a day runs fine on an entry plan. What matters is not the biggest number on the page but the limits that actually stop you.
