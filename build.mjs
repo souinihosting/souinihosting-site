@@ -111,8 +111,10 @@ const FAVICON = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><re
 
 const pagePath = (lang, page) => (page === "index" ? (lang === "en" ? "index.html" : lang + ".html") : (lang === "en" ? page + ".html" : lang + "-" + page + ".html"));
 
+const plansHref = (lang) => (lang === "en" ? "/plans/" : "/fr/plans/");
+
 function header(lang, page) {
-  const nav = NAV[lang].map(([k, label]) => `<a href="${pagePath(lang, k)}"${k === page ? ' class="active"' : ""}>${label}</a>`).join("");
+  const nav = NAV[lang].map(([k, label]) => `<a href="${k === "plans" ? plansHref(lang) : pagePath(lang, k)}"${k === page ? ' class="active"' : ""}>${label}</a>`).join("");
   const langs = LANGS.map((lg) => `<a href="${pagePath(lg, page)}"${lg === lang ? ' class="active"' : ""}>${LABEL[lg]}</a>`).join("");
   return `<header class="site-head"><div class="wrap head-inner">
   <a class="brand" href="${pagePath(lang, "index")}"><span class="brand-mark">${LOGO}</span><span class="brand-name">SOUINI<span>HOSTING</span></span></a>
@@ -123,7 +125,7 @@ function header(lang, page) {
 
 function footer(lang) {
   const t = COPY[lang];
-  const nav = NAV[lang].map(([k, label]) => `<li><a href="${pagePath(lang, k)}">${label}</a></li>`).join("") + `<li><a href="/blog/">${ARTICLES_LABEL[lang]}</a></li>`;
+  const nav = NAV[lang].map(([k, label]) => `<li><a href="${k === "plans" ? plansHref(lang) : pagePath(lang, k)}">${label}</a></li>`).join("") + `<li><a href="/blog/">${ARTICLES_LABEL[lang]}</a></li>`;
   const langs = LANGS.map((lg) => `<li><a href="${pagePath(lg, "index")}">${LABEL[lg]}</a></li>`).join("");
   return `<footer class="site-foot"><div class="wrap foot-grid">
   <div><div class="brand-name small">SOUINI<span>HOSTING</span></div><p class="muted">${esc(t.foot_company_text)}</p></div>
