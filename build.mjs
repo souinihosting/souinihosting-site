@@ -624,7 +624,7 @@ function plansIndexPage(lang) {
       <div class="plan-price"><span class="amount">${esc(p.price)}</span><span class="period">${esc(p.period)}</span></div>
       <p class="plan-billing">${esc(p.billing)}</p>
       <ul class="plan-list">${lines}</ul>
-      <a class="btn btn-solid" href="${planPath(lang, key)}">${esc(p.secondary)}</a>
+      <a class="btn btn-solid" href="${planPath(lang, key)}">${lang === "en" ? "See the " + esc(p.name) + " plan" : "Voir l'offre " + esc(p.name)}</a>
       <a class="link" href="${p.order}" target="_blank" rel="noopener">${esc(p.cta)}</a>
     </article>`;
   }).join("");
