@@ -149,3 +149,20 @@ a:hover{text-decoration:underline}
 .article-cover{margin:0 0 30px}
 .article-cover img{width:100%;height:auto;display:block;border-radius:var(--radius);border:1px solid var(--line);box-shadow:0 6px 24px rgba(10,37,64,.08)}
 .card-thumb{width:100%;height:170px;object-fit:cover;display:block;border-radius:10px;margin-bottom:16px}
+
+.plan-page h2{margin-top:1.8em}
+.plan-hero{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:start}
+.plan-hero .plan-card{margin:0}
+.plan-intro p{margin-bottom:1em}
+.plan-intro p:last-child{margin-bottom:0}
+.trust-row{list-style:none;padding:0;margin:30px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.trust-row li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:.92rem;color:var(--ink);font-weight:600}
+.spec-table{width:100%;border-collapse:collapse;margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.spec-table th,.spec-table td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--line);font-size:.95rem;vertical-align:top}
+.spec-table th{width:40%;color:var(--ink);font-weight:600;background:var(--bg)}
+.spec-table tr:last-child th,.spec-table tr:last-child td{border-bottom:0}
+.plan-links{margin-top:30px;display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.page-head .article-date a{color:#6a819c;text-decoration:none}
+.page-head .article-date a:hover{text-decoration:underline}
+@media (max-width:920px){.plan-hero{grid-template-columns:1fr}.trust-row{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.trust-row{grid-template-columns:1fr}.spec-table th{width:46%}}
