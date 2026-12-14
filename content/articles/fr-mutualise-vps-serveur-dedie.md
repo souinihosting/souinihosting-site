@@ -45,7 +45,7 @@ Il se justifie pour un gros catalogue, une application métier, un trafic import
 
 Notre offre mutualisée StarterPlus est à $3.92/mo, facturé 47,00 $ par an, avec 5 domaines hébergés, 500 comptes e-mail, un panneau multilingue et une installation en 1 clic, et une garantie satisfait ou remboursé de 30 jours. Les VPS commencent à 14,50 $/mois, avec IP dédiée, et les serveurs dédiés à 76,00 $/mois.
 
-Le même hébergement est disponible dans quatre centres de données : Chicago, Coventry, Sofia et Sydney. Les fonctions et le prix sont identiques dans chaque centre, et le choix se fait selon la distance de vos visiteurs.
+Le même hébergement est disponible dans cinq centres de données : Chicago, Coventry, Pori (Finlande), Sofia et Sydney. Les fonctions et le prix sont identiques dans chaque centre, et le choix se fait selon la distance de vos visiteurs.
 
 ## Vous pouvez commencer petit
 
