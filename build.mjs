@@ -353,6 +353,292 @@ function writeFile(rel, content) {
   fs.writeFileSync(full, content);
 }
 
+// ---- Plan pages: /plans/ and /fr/plans/ ----
+const PLANS = {
+  en: {
+    indexTitle: "Cloud hosting plans: StarterPlus and Professional | Souini Hosting",
+    indexDesc: "Two cloud hosting plans side by side: StarterPlus at 3.92 USD a month, Professional at 8.67 USD a month, both billed yearly with a 30-day money-back guarantee.",
+    indexH1: "Two plans, side by side",
+    indexLead: "Both plans run on the same platform, in the same five data centres, with the same 24/7 support and 30-day money-back guarantee. The difference is how many sites you run and what they need.",
+    specsTitle: "What is included",
+    dcTitle: "Where your site lives",
+    dcText: "Choose a data centre in Chicago, Coventry, Pori, Sofia or Sydney. The plan features and the price are the same in every location.",
+    compareTitle: "Compare the two plans",
+    orderNote: "Orders, renewals and the client area are handled on souini.online.",
+    starterplus: {
+      name: "StarterPlus",
+      buyer: "For a business that runs a handful of websites.",
+      title: "StarterPlus Cloud Hosting, 3.92 USD a Month | Souini Hosting",
+      desc: "Cloud hosting for a small business: 5 domains, 500 mailboxes, 20 MySQL databases, NVMe storage and 24/7 support. 3.92 USD a month, 47.00 a year.",
+      h1: "StarterPlus: cloud hosting for a business with a few sites",
+      intro: "StarterPlus is the plan for a business that runs a handful of websites and wants one bill instead of five. It carries five hosted domains, unlimited subdomains, 500 email accounts and 20 MySQL databases, on NVMe storage with no disk-space cap and no monthly traffic cap.\n\nEverything you need to publish is already inside the price: the multi-language control panel, a one-click installer for more than 40 applications, ModSecurity, WHOIS privacy, storage and mail on ZFS, and the choice of a data centre in Chicago, Coventry, Pori, Sofia or Sydney.\n\nYou pay 47.00 USD once for twelve months, which is 3.92 USD a month, and the plan is covered by a 30-day money-back guarantee. Support is available around the clock, and the helpdesk answers a ticket in under an hour.\n\nIt suits a studio, a shop with a catalogue site, a consultant running a few client domains, or anyone moving off a host that charges per site. When five domains is no longer enough, Professional lifts the limits without a migration.",
+      price: "$3.92", period: "/mo", billing: "Billed yearly at $47.00",
+      cta: "Order StarterPlus, 47.00 USD a year",
+      secondary: "See everything the plan includes",
+      order: "https://souini.online/order/?s_l=en&s_id=292794&plan=1",
+      trust: ["30-day money-back guarantee", "99.9% uptime", "Support 24/7", "Ticket reply under one hour"],
+      specs: [["Hosted domains", "5"], ["Subdomains", "Unlimited"], ["E-mail accounts", "500"], ["MySQL databases", "20"], ["Storage", "NVMe, no disk-space cap"], ["Monthly traffic", "No cap"], ["VPN traffic", "15 GB"], ["Control panel", "Multilingual"], ["Installer", "1-click, more than 40 applications"], ["Security", "ModSecurity, WHOIS privacy"], ["Storage and mail", "ZFS"], ["Uptime", "99.9%"], ["Support", "24/7, ticket reply under one hour"]],
+      ld: `<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "StarterPlus Cloud Web Hosting",
+  "description": "Cloud hosting with 5 hosted domains, unlimited subdomains, 500 email accounts, 20 MySQL databases, NVMe storage and unlimited monthly traffic. Billed 47.00 USD for 12 months.",
+  "image": "https://souini.online/template2/img/cloud-hosting-03.png",
+  "brand": { "@type": "Brand", "name": "Souini Hosting" },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://souini.online/linux-cloud-web-hosting-services/starterplus/",
+    "price": "47.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": { "@type": "Organization", "name": "Souini Hosting" },
+    "priceSpecification": {
+      "@type": "UnitPriceSpecification",
+      "price": "3.92",
+      "priceCurrency": "USD",
+      "unitCode": "MON",
+      "billingDuration": { "@type": "QuantitativeValue", "value": 12, "unitCode": "MON" }
+    }
+  }
+}
+</script>`
+    },
+    professional: {
+      name: "Professional",
+      buyer: "For a business that has stopped counting its sites.",
+      title: "Professional Hosting, 8.67 USD a Month | Souini Hosting",
+      desc: "Unlimited domains, mailboxes and MySQL databases, with Python, PHP, PostgreSQL, Varnish and Node.js. 8.67 USD a month, 104.00 USD a year.",
+      h1: "Professional: cloud hosting for many sites, one account",
+      intro: "Professional is for the business that has stopped counting sites. Domains, mailboxes, MySQL databases, subdomains and FTP accounts are all unlimited, on NVMe storage with no disk-space cap and no monthly traffic cap, plus 25 GB of VPN traffic.\n\nIt is the plan for work that needs more than a website. PHP, Python and Perl run alongside MySQL and PostgreSQL, with more than 9,000 Perl modules available, InnoDB tables and external MySQL connections. Memcached, Varnish and Node.js are built into the control panel to cache what a dynamic site serves most often.\n\nYou pay 104.00 USD once for twelve months, which is 8.67 USD a month, covered by the same 30-day money-back guarantee as every other plan. Support is available around the clock, the helpdesk answers a ticket in under an hour, and the platform carries a 99.9% uptime guarantee.\n\nIt suits a small agency hosting client sites, an online shop with a growing catalogue, a community site, or a developer who wants one account for several projects. Everything in StarterPlus is here with the ceilings removed.",
+      price: "$8.67", period: "/mo", billing: "Billed yearly at $104.00",
+      cta: "Order Professional, 104.00 USD a year",
+      secondary: "Compare Professional with StarterPlus",
+      order: "https://souini.online/order/?s_l=en&s_id=292794&plan=2",
+      trust: ["30-day money-back guarantee", "99.9% uptime", "Support 24/7", "Ticket reply under one hour"],
+      specs: [["Hosted domains", "Unlimited"], ["Subdomains", "Unlimited"], ["E-mail accounts", "Unlimited"], ["MySQL databases", "Unlimited"], ["FTP accounts", "Unlimited"], ["Storage", "NVMe, no disk-space cap"], ["Monthly traffic", "No cap"], ["VPN traffic", "25 GB"], ["Languages", "PHP, Python, Perl"], ["Databases", "MySQL, PostgreSQL, InnoDB, external MySQL connections"], ["Perl modules", "More than 9,000"], ["Accelerators", "Memcached, Varnish, Node.js"], ["Uptime", "99.9%"], ["Support", "24/7, ticket reply under one hour"]],
+      ld: `<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Professional Cloud Web Hosting",
+  "description": "Cloud hosting with unlimited hosted domains, unlimited email accounts, unlimited MySQL databases, 25 GB VPN traffic, PHP, Python, Perl, PostgreSQL, Varnish and Node.js. Billed 104.00 USD for 12 months.",
+  "image": "https://souini.online/template2/img/hosting-platform-03.png",
+  "brand": { "@type": "Brand", "name": "Souini Hosting" },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://souini.online/linux-cloud-web-hosting-services/professional/",
+    "price": "104.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": { "@type": "Organization", "name": "Souini Hosting" },
+    "priceSpecification": {
+      "@type": "UnitPriceSpecification",
+      "price": "8.67",
+      "priceCurrency": "USD",
+      "unitCode": "MON",
+      "billingDuration": { "@type": "QuantitativeValue", "value": 12, "unitCode": "MON" }
+    }
+  }
+}
+</script>`
+    }
+  },
+  fr: {
+    indexTitle: "Hébergement cloud : StarterPlus et Professional | Souini Hosting",
+    indexDesc: "Deux offres d'hébergement cloud côte à côte : StarterPlus à 3,92 USD par mois, Professional à 8,67 USD par mois, facturées annuellement avec une garantie de remboursement de 30 jours.",
+    indexH1: "Deux offres, côte à côte",
+    indexLead: "Les deux offres tournent sur la même plateforme, dans les mêmes cinq centres de données, avec le même support 24/7 et la même garantie de remboursement de 30 jours. La différence tient au nombre de sites et à leurs besoins.",
+    specsTitle: "Ce qui est compris",
+    dcTitle: "Où se trouve votre site",
+    dcText: "Choisissez un centre de données à Chicago, Coventry, Pori, Sofia ou Sydney. Les fonctions et le prix sont les mêmes dans chaque centre.",
+    compareTitle: "Comparer les deux offres",
+    orderNote: "Les commandes, les renouvellements et l'espace client sont gérés sur souini.online.",
+    starterplus: {
+      name: "StarterPlus",
+      buyer: "Pour une entreprise qui gère quelques sites.",
+      title: "Hébergement StarterPlus 3,92 USD/mois | Souini Hosting",
+      desc: "Hébergement cloud pour une petite entreprise: 5 domaines, 500 boîtes mail, 20 bases MySQL, NVMe et support 24/7. 3,92 USD par mois, 47,00 par an.",
+      h1: "StarterPlus: l'hébergement cloud d'une entreprise qui gère quelques sites",
+      intro: "StarterPlus est le forfait d'une entreprise qui gère quelques sites et préfère une seule facture. Il comprend cinq domaines hébergés, un nombre illimité de sous-domaines, 500 comptes e-mail et 20 bases de données MySQL, sur stockage NVMe sans quota d'espace disque ni plafond de trafic mensuel.\n\nTout ce qu'il faut pour publier est déjà compris dans le prix: le panneau de contrôle multilingue, un installateur en un clic pour plus de 40 applications, ModSecurity, la protection des données WHOIS, le stockage et la messagerie sur ZFS, et le choix d'un centre de données à Chicago, Coventry, Pori, Sofia ou Sydney.\n\nVous payez 47,00 USD une fois pour douze mois, soit 3,92 USD par mois, et le forfait est couvert par une garantie de remboursement de 30 jours. Le support est disponible 24/7 et le délai de réponse à un ticket est inférieur à une heure.\n\nIl convient à un studio, à une boutique avec un site catalogue, à un consultant qui gère les domaines de ses clients, ou à quiconque quitte un hébergeur qui facture au site. Quand cinq domaines ne suffisent plus, Professional relève les limites sans migration.",
+      price: "3,92 $", period: "/mois", billing: "Facturé 47,00 $ par an",
+      cta: "Commander StarterPlus, 47,00 USD par an",
+      secondary: "Voir tout ce que le forfait comprend",
+      order: "https://souini.online/order/?s_l=fr&s_id=292794&plan=1",
+      trust: ["Garantie de remboursement de 30 jours", "Disponibilité 99,9 %", "Support 24/7", "Réponse à un ticket en moins d'une heure"],
+      specs: [["Domaines hébergés", "5"], ["Sous-domaines", "Illimités"], ["Comptes e-mail", "500"], ["Bases MySQL", "20"], ["Stockage", "NVMe, sans quota d'espace disque"], ["Trafic mensuel", "Sans plafond"], ["Trafic VPN", "15 Go"], ["Panneau de contrôle", "Multilingue"], ["Installateur", "1 clic, plus de 40 applications"], ["Sécurité", "ModSecurity, protection WHOIS"], ["Stockage et messagerie", "ZFS"], ["Disponibilité", "99,9 %"], ["Support", "24/7, réponse à un ticket en moins d'une heure"]],
+      ld: `<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "StarterPlus Cloud Web Hosting",
+  "description": "Cloud hosting with 5 hosted domains, unlimited subdomains, 500 email accounts, 20 MySQL databases, NVMe storage and unlimited monthly traffic. Billed 47.00 USD for 12 months.",
+  "image": "https://souini.online/template2/img/cloud-hosting-03.png",
+  "brand": { "@type": "Brand", "name": "Souini Hosting" },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://souini.online/linux-cloud-web-hosting-services/starterplus/",
+    "price": "47.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": { "@type": "Organization", "name": "Souini Hosting" },
+    "priceSpecification": {
+      "@type": "UnitPriceSpecification",
+      "price": "3.92",
+      "priceCurrency": "USD",
+      "unitCode": "MON",
+      "billingDuration": { "@type": "QuantitativeValue", "value": 12, "unitCode": "MON" }
+    }
+  }
+}
+</script>`
+    },
+    professional: {
+      name: "Professional",
+      buyer: "Pour une entreprise qui a cessé de compter ses sites.",
+      title: "Hébergement Professional 8,67 USD/mois | Souini Hosting",
+      desc: "Domaines, boîtes mail et bases MySQL illimités, avec Python, PHP, PostgreSQL, Varnish et Node.js. 8,67 USD par mois, 104,00 USD par an.",
+      h1: "Professional: l'hébergement cloud de plusieurs sites sur un seul compte",
+      intro: "Professional s'adresse à l'entreprise qui a cessé de compter ses sites. Les domaines, les boîtes mail, les bases MySQL, les sous-domaines et les comptes FTP sont illimités, sur stockage NVMe sans quota d'espace disque ni plafond de trafic mensuel, avec 25 Go de trafic VPN.\n\nC'est le forfait d'un travail qui va au-delà d'un site vitrine. PHP, Python et Perl tournent aux côtés de MySQL et PostgreSQL, avec plus de 9 000 modules Perl, les tables InnoDB et les connexions MySQL externes. Memcached, Varnish et Node.js sont intégrés au panneau de contrôle pour mettre en cache ce qu'un site dynamique sert le plus souvent.\n\nVous payez 104,00 USD une fois pour douze mois, soit 8,67 USD par mois, avec la même garantie de remboursement de 30 jours que les autres forfaits. Le support est disponible 24/7, le délai de réponse à un ticket est inférieur à une heure, et la plateforme est couverte par une garantie de disponibilité de 99,9 %.\n\nIl convient à une petite agence qui héberge les sites de ses clients, à une boutique en ligne dont le catalogue grandit, à un site communautaire, ou à un développeur qui veut un seul compte pour plusieurs projets. Tout StarterPlus est ici, sans les plafonds.",
+      price: "8,67 $", period: "/mois", billing: "Facturé 104,00 $ par an",
+      cta: "Commander Professional, 104,00 USD par an",
+      secondary: "Comparer Professional et StarterPlus",
+      order: "https://souini.online/order/?s_l=fr&s_id=292794&plan=2",
+      trust: ["Garantie de remboursement de 30 jours", "Disponibilité 99,9 %", "Support 24/7", "Réponse à un ticket en moins d'une heure"],
+      specs: [["Domaines hébergés", "Illimités"], ["Sous-domaines", "Illimités"], ["Comptes e-mail", "Illimités"], ["Bases MySQL", "Illimitées"], ["Comptes FTP", "Illimités"], ["Stockage", "NVMe, sans quota d'espace disque"], ["Trafic mensuel", "Sans plafond"], ["Trafic VPN", "25 Go"], ["Langages", "PHP, Python, Perl"], ["Bases de données", "MySQL, PostgreSQL, InnoDB, connexions MySQL externes"], ["Modules Perl", "Plus de 9 000"], ["Accélérateurs", "Memcached, Varnish, Node.js"], ["Disponibilité", "99,9 %"], ["Support", "24/7, réponse à un ticket en moins d'une heure"]],
+      ld: `<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Professional Cloud Web Hosting",
+  "description": "Cloud hosting with unlimited hosted domains, unlimited email accounts, unlimited MySQL databases, 25 GB VPN traffic, PHP, Python, Perl, PostgreSQL, Varnish and Node.js. Billed 104.00 USD for 12 months.",
+  "image": "https://souini.online/template2/img/hosting-platform-03.png",
+  "brand": { "@type": "Brand", "name": "Souini Hosting" },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://souini.online/linux-cloud-web-hosting-services/professional/",
+    "price": "104.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": { "@type": "Organization", "name": "Souini Hosting" },
+    "priceSpecification": {
+      "@type": "UnitPriceSpecification",
+      "price": "8.67",
+      "priceCurrency": "USD",
+      "unitCode": "MON",
+      "billingDuration": { "@type": "QuantitativeValue", "value": 12, "unitCode": "MON" }
+    }
+  }
+}
+</script>`
+    }
+  }
+};
+
+const PLAN_KEYS = ["starterplus", "professional"];
+
+function planPath(lang, key) {
+  return (lang === "en" ? "/plans/" : "/fr/plans/") + (key ? key + "/" : "");
+}
+
+function planShell(lang, path, title, desc, body, extraHead) {
+  return `<!doctype html>
+<html lang="${lang}" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(desc)}">
+<link rel="canonical" href="${SITE}${path}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(desc)}">
+<meta property="og:type" content="product">
+<meta name="theme-color" content="#0a2540">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+${extraHead || ""}</head>
+<body>
+<a class="skip" href="#main">${esc(COPY[lang].nav_skip)}</a>
+${header(lang, "plans")}
+<main id="main">
+${body}
+</main>
+${footer(lang)}
+</body>
+</html>
+`;
+}
+
+function planPage(lang, key) {
+  const t = PLANS[lang][key];
+  const otherKey = key === "starterplus" ? "professional" : "starterplus";
+  const other = PLANS[lang][otherKey];
+  const home = lang === "en" ? "/" : "/fr.html";
+  const idx = planPath(lang);
+  const intro = t.intro.split("\n\n").map((p) => `<p>${esc(p)}</p>`).join("");
+  const rows = t.specs.map(([k, v]) => `<tr><th scope="row">${esc(k)}</th><td>${esc(v)}</td></tr>`).join("");
+  const trust = t.trust.map((x) => `<li>${esc(x)}</li>`).join("");
+  const body = `<section class="page-head"><div class="wrap">
+  <p class="article-date"><a href="${home}">${lang === "en" ? "Home" : "Accueil"}</a> / <a href="${idx}">${lang === "en" ? "Plans" : "Offres"}</a> / ${esc(t.name)}</p>
+  <h1>${esc(t.h1)}</h1>
+  <p class="lead">${esc(t.buyer)}</p>
+</div></section>
+<section class="section"><div class="wrap plan-page">
+  <div class="plan-hero">
+    <div class="plan-card">
+      <div class="plan-head"><h2 class="plan-name">${esc(t.name)}</h2>
+      <div class="plan-price"><span class="amount">${esc(t.price)}</span><span class="period">${esc(t.period)}</span></div>
+      <p class="plan-billing">${esc(t.billing)}</p></div>
+      <a class="btn btn-solid" href="${t.order}" target="_blank" rel="noopener">${esc(t.cta)}</a>
+      <p class="fineprint">${esc(t.trust[0])}.</p>
+    </div>
+    <div class="plan-intro">${intro}</div>
+  </div>
+  <ul class="trust-row">${trust}</ul>
+  <h2 id="specs">${esc(PLANS[lang].specsTitle)}</h2>
+  <table class="spec-table"><tbody>${rows}</tbody></table>
+  <h2>${esc(PLANS[lang].dcTitle)}</h2>
+  <p>${esc(PLANS[lang].dcText)}</p>
+  <div class="plan-links">
+    <a class="btn btn-ghost" href="${planPath(lang, otherKey)}">${esc(t.secondary)}</a>
+    <a class="link" href="${idx}">${esc(PLANS[lang].compareTitle)} &rarr;</a>
+  </div>
+  <p class="fineprint" style="margin-top:26px">${esc(PLANS[lang].orderNote)}</p>
+</div></section>`;
+  return planShell(lang, planPath(lang, key), t.title, t.desc, body, t.ld);
+}
+
+function plansIndexPage(lang) {
+  const t = PLANS[lang];
+  const home = lang === "en" ? "/" : "/fr.html";
+  const cards = PLAN_KEYS.map((key) => {
+    const p = t[key];
+    const lines = p.specs.slice(0, 5).map(([k, v]) => `<li><strong>${esc(k)}:</strong> ${esc(v)}</li>`).join("");
+    return `<article class="card tall">
+      <h2>${esc(p.name)}</h2>
+      <p class="lead">${esc(p.buyer)}</p>
+      <div class="plan-price"><span class="amount">${esc(p.price)}</span><span class="period">${esc(p.period)}</span></div>
+      <p class="plan-billing">${esc(p.billing)}</p>
+      <ul class="plan-list">${lines}</ul>
+      <a class="btn btn-solid" href="${planPath(lang, key)}">${esc(p.secondary)}</a>
+      <a class="link" href="${p.order}" target="_blank" rel="noopener">${esc(p.cta)}</a>
+    </article>`;
+  }).join("");
+  const body = `<section class="page-head"><div class="wrap">
+  <p class="article-date"><a href="${home}">${lang === "en" ? "Home" : "Accueil"}</a></p>
+  <h1>${esc(t.indexH1)}</h1>
+  <p class="lead">${esc(t.indexLead)}</p>
+</div></section>
+<section class="section"><div class="wrap"><div class="grid two">${cards}</div></div></section>
+<section class="section alt"><div class="wrap"><h2>${esc(t.dcTitle)}</h2><p>${esc(t.dcText)}</p>
+<p class="fineprint" style="margin-top:18px">${esc(t.orderNote)}</p></div></section>`;
+  return planShell(lang, planPath(lang), t.indexTitle, t.indexDesc, body, "");
+}
+
 function writeImages() {
   const src = path.join("assets", "blog");
   if (!fs.existsSync(src)) return;
@@ -379,6 +665,14 @@ function main() {
     writeFile(pagePath(lang, "about"), shell(lang, "about", t.about_title + " | SOUINIHOSTING", t.about_lead, aboutBody(lang)));
     writeFile(pagePath(lang, "contact"), shell(lang, "contact", t.contact_title + " | SOUINIHOSTING", t.contact_lead, contactBody(lang)));
     for (const p of ["index", "plans", "about", "contact"]) urls.push(p === "index" ? (lang === "en" ? "" : lang + ".html") : pagePath(lang, p));
+  }
+  for (const lang of ["en", "fr"]) {
+    for (const key of PLAN_KEYS) {
+      writeFile(planPath(lang, key).slice(1) + "index.html", planPage(lang, key));
+      urls.push(planPath(lang, key).slice(1));
+    }
+    writeFile(planPath(lang).slice(1) + "index.html", plansIndexPage(lang));
+    urls.push(planPath(lang).slice(1));
   }
   writeFile("blog/index.html", blogIndex(articles));
   urls.push("blog/");
